@@ -74,6 +74,13 @@ tests:
     # Added to the loader's own fatal signatures, never replacing them.
     fatal-extra: []
 
+    # Copied into the update pull request under "Mod report", asserted by
+    # nothing: a potion Minecraft adds and the mod does not extend yet is news,
+    # not a broken mod. Logged by PotionCoverage when the server starts; the
+    # summary and the missing potions share the prefix, so one pattern.
+    report:
+      - pattern: "Potion coverage: *"
+
 release:
   # `github` needs no token: it publishes a GitHub release on the release tag,
   # with the mod jar and the sources jar attached. It runs after the tag and
