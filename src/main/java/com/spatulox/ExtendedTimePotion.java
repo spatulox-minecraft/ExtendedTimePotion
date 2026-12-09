@@ -210,6 +210,10 @@ public class ExtendedTimePotion implements ModInitializer {
             // The CI checks this line to validate compatibility with a new version
             // (see .github/mc-bump.yml, tests.server.expect).
             LOGGER.info("Brewing mixes registered: {} recipes", mixes);
+
+            // Copied into the update pull request (tests.server.report), so a
+            // potion Minecraft adds shows up there without failing anything.
+            PotionCoverage.compute().log(LOGGER);
         });
 
         long registered = BuiltInRegistries.POTION.keySet().stream()
