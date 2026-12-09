@@ -186,6 +186,12 @@ public class ExtendedTimePotion implements ModInitializer {
     public static Holder<Potion> ULTRA_LONG_INFESTED = registerPotion("ultra_long_infested",
             new Potion("infested", new MobEffectInstance(MobEffects.INFESTED, FIFTEEN_MINUTES)));
 
+    // FREEZING (added in Minecraft 26.4)
+    public static Holder<Potion> LONG_LONG_FREEZING = registerPotion("long_long_freezing",
+            new Potion("freezing", new MobEffectInstance(MobEffects.FREEZING, ELEVEN_MINUTES)));
+    public static Holder<Potion> ULTRA_LONG_FREEZING = registerPotion("ultra_long_freezing",
+            new Potion("freezing", new MobEffectInstance(MobEffects.FREEZING, FIFTEEN_MINUTES)));
+
     @Override
     public void onInitialize() {
 
