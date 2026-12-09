@@ -31,6 +31,13 @@ workflows:
     # and no workflow noticed. Running it red is what makes that visible; it
     # still opens an issue, it just does not hold the pipeline hostage.
     blocking: false
+  # Regenerate src/main/generated and fail when it differs from what is
+  # committed: the jar ships the committed files. Caught neither the forgotten
+  # runDatagen nor Fabric API 0.169 moving every recipe to the datagen module's
+  # namespace before this. Task and output are the defaults (runDatagen,
+  # src/main/generated).
+  datagen:
+    enabled: true
 
 version:
   # 26.2-1.1.0 — the left half is derived from the versions actually tested, the
