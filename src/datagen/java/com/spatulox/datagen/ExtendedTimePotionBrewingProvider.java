@@ -184,5 +184,9 @@ class ExtendedTimePotionBrewingProvider extends BrewingProvider {
         // INFESTED
         buildMix(Potions.INFESTED, Items.GOLD_NUGGET, ExtendedTimePotion.LONG_LONG_INFESTED);
         buildMix(ExtendedTimePotion.LONG_LONG_INFESTED, Items.GOLDEN_CARROT, ExtendedTimePotion.ULTRA_LONG_INFESTED);
+
+        // FREEZING
+        buildMix(Potions.LONG_FREEZING, Items.GOLD_NUGGET, ExtendedTimePotion.LONG_LONG_FREEZING);
+        buildMix(ExtendedTimePotion.LONG_LONG_FREEZING, Items.GOLDEN_CARROT, ExtendedTimePotion.ULTRA_LONG_FREEZING);
     }
 }

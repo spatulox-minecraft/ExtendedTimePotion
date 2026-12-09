@@ -1,5 +1,6 @@
 package com.spatulox.datagen;
 
+import com.spatulox.ExtendedTimePotion;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
@@ -21,6 +22,16 @@ public class ExtendedTimePotionDataGenerator implements DataGeneratorEntrypoint 
     public void onInitializeDataGenerator(FabricDataGenerator generator) {
         FabricDataGenerator.Pack pack = generator.createPack();
         pack.addProvider(BrewingRecipes::new);
+    }
+
+    /**
+     * The data belongs to the mod, not to this datagen-only one. Since Fabric API
+     * 0.169 (26.4) the recipe ids are normalised to this id, so leaving it to the
+     * default files every recipe under data/extended-time-potion-datagen.
+     */
+    @Override
+    public String getEffectiveModId() {
+        return ExtendedTimePotion.MOD_ID;
     }
 
     private static class BrewingRecipes extends FabricRecipeProvider {
